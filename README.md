@@ -13,9 +13,13 @@
 
 A console-based Java application that simulates a university exam portal. The user enters a roll number, the system fetches the student's record (name, attendance, fee status) from a mock database, checks exam eligibility, and prints either an **Admit Card** or a **Rejection Slip**.
 
+This project was developed as an Object-Oriented Programming (OOP) assignment at the **Institute of Mathematics & Computer Science, University of Sindh, Jamshoro**.
+
 > **Note:** All student data in this project is fictional and used for demonstration only.
 
 **Author:** Zaid Leghari
+**University:** University of Sindh, Jamshoro
+**Institute:** Mathematics & Computer Science
 **Roll No:** 134/CSM 2026
 **Language:** Java (JDK 8+)
 **Project type:** University OOP assignment
@@ -62,7 +66,7 @@ ExamAdmitCard/
 Make sure the JDK is installed (check with `javac -version`).
 
 ```bash
-git clone https://github.com/<your-username>/ExamAdmitCard.git
+git clone https://github.com/zaidleghari990/ExamAdmitCard.git
 cd ExamAdmitCard/src
 javac *.java
 java Main
@@ -132,4 +136,4 @@ STATUS: ELIGIBLE TO SIT IN FINAL EXAM [OK]
 
 ---
 
-Developed by **Zaid Leghari** | 134/CSM 2026
+Developed by **Zaid Leghari** | 134/CSM 2026 | University of Sindh, Jamshoro
